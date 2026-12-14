@@ -1,0 +1,351 @@
+{
+  "2000": {
+    "scenes": [],
+    "reason": "No LT05 Tier 1 candidate in the catalogue for January\u2013March 2000."
+  },
+  "2010": {
+    "scenes": [
+      {
+        "id": "LT05_L2SP_144051_20100216_02_T1",
+        "product": "LT05_L2SP_144051_20100216_20200824_02_T1",
+        "utc": "2010-02-16T05:01:46.967088Z",
+        "platform": "landsat-5",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.0,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_144051_20100216_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B1.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B2.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B3.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B4.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B5.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100216_20200824_02_T1/LT05_L2SP_144051_20100216_20200824_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LT05_L2SP_144051_20100131_02_T1",
+        "product": "LT05_L2SP_144051_20100131_20200825_02_T1",
+        "utc": "2010-01-31T05:01:44.003069Z",
+        "platform": "landsat-5",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 1.0,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_144051_20100131_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B1.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B2.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B3.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B4.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B5.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100131_20200825_02_T1/LT05_L2SP_144051_20100131_20200825_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LT05_L2SP_144051_20100115_02_T1",
+        "product": "LT05_L2SP_144051_20100115_20200825_02_T1",
+        "utc": "2010-01-15T05:01:40.299000Z",
+        "platform": "landsat-5",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 55.0,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_144051_20100115_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_SR_B1.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_SR_B2.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_SR_B3.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_SR_B4.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_SR_B5.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/tm/2010/144/051/LT05_L2SP_144051_20100115_20200825_02_T1/LT05_L2SP_144051_20100115_20200825_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      }
+    ],
+    "reason": null
+  },
+  "2020": {
+    "scenes": [
+      {
+        "id": "LC08_L2SP_144051_20200331_02_T1",
+        "product": "LC08_L2SP_144051_20200331_20200822_02_T1",
+        "utc": "2020-03-31T05:10:34.632534Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.01,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20200331_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200331_20200822_02_T1/LC08_L2SP_144051_20200331_20200822_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20200315_02_T1",
+        "product": "LC08_L2SP_144051_20200315_20200822_02_T1",
+        "utc": "2020-03-15T05:10:43.898567Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.08,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20200315_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200315_20200822_02_T1/LC08_L2SP_144051_20200315_20200822_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20200228_02_T1",
+        "product": "LC08_L2SP_144051_20200228_20200822_02_T1",
+        "utc": "2020-02-28T05:10:50.713804Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 10.52,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20200228_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200228_20200822_02_T1/LC08_L2SP_144051_20200228_20200822_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20200212_02_T1",
+        "product": "LC08_L2SP_144051_20200212_20200823_02_T1",
+        "utc": "2020-02-12T05:10:54.961902Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 7.5,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20200212_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200212_20200823_02_T1/LC08_L2SP_144051_20200212_20200823_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20200127_02_T1",
+        "product": "LC08_L2SP_144051_20200127_20200823_02_T1",
+        "utc": "2020-01-27T05:10:59.409508Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.01,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20200127_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200127_20200823_02_T1/LC08_L2SP_144051_20200127_20200823_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20200111_02_T1",
+        "product": "LC08_L2SP_144051_20200111_20200823_02_T1",
+        "utc": "2020-01-11T05:11:03.738690Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 1.26,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20200111_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2020/144/051/LC08_L2SP_144051_20200111_20200823_02_T1/LC08_L2SP_144051_20200111_20200823_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      }
+    ],
+    "reason": null
+  },
+  "2025": {
+    "scenes": [
+      {
+        "id": "LC08_L2SP_144051_20250329_02_T1",
+        "product": "LC08_L2SP_144051_20250329_20250401_02_T1",
+        "utc": "2025-03-29T05:10:31.714411Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.28,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250329_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250329_20250401_02_T1/LC08_L2SP_144051_20250329_20250401_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20250313_02_T1",
+        "product": "LC08_L2SP_144051_20250313_20250325_02_T1",
+        "utc": "2025-03-13T05:10:41.298849Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 1.18,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250313_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250313_20250325_02_T1/LC08_L2SP_144051_20250313_20250325_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20250225_02_T1",
+        "product": "LC08_L2SP_144051_20250225_20250304_02_T1",
+        "utc": "2025-02-25T05:10:44.034132Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.53,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250225_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250225_20250304_02_T1/LC08_L2SP_144051_20250225_20250304_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20250209_02_T1",
+        "product": "LC08_L2SP_144051_20250209_20250215_02_T1",
+        "utc": "2025-02-09T05:10:54.784381Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 0.18,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250209_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250209_20250215_02_T1/LC08_L2SP_144051_20250209_20250215_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20250124_02_T1",
+        "product": "LC08_L2SP_144051_20250124_20250130_02_T1",
+        "utc": "2025-01-24T05:10:51.061736Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 7.96,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250124_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250124_20250130_02_T1/LC08_L2SP_144051_20250124_20250130_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      },
+      {
+        "id": "LC08_L2SP_144051_20250108_02_T1",
+        "product": "LC08_L2SP_144051_20250108_20250121_02_T1",
+        "utc": "2025-01-08T05:10:57.386411Z",
+        "platform": "landsat-8",
+        "path": "144",
+        "row": "051",
+        "level": "L2SP",
+        "cloud": 2.67,
+        "uri": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_144051_20250108_02_T1",
+        "assets": {
+          "blue": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_SR_B2.TIF",
+          "green": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_SR_B3.TIF",
+          "red": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_SR_B4.TIF",
+          "nir08": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_SR_B5.TIF",
+          "swir16": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_SR_B6.TIF",
+          "swir22": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_SR_B7.TIF",
+          "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_QA_PIXEL.TIF",
+          "qa_radsat": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/144/051/LC08_L2SP_144051_20250108_20250121_02_T1/LC08_L2SP_144051_20250108_20250121_02_T1_QA_RADSAT.TIF"
+        },
+        "credit": "Landsat data courtesy of the U.S. Geological Survey"
+      }
+    ],
+    "reason": null
+  }
+}

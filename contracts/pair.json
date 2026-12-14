@@ -1,0 +1,47 @@
+{
+  "type": "object",
+  "required": [
+    "years",
+    "url",
+    "approved",
+    "quality",
+    "release",
+    "squares"
+  ],
+  "properties": {
+    "years": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "integer",
+        "minimum": 2000,
+        "maximum": 2025
+      },
+      "maxItems": 2,
+      "uniqueItems": true
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approved": {
+      "type": "boolean"
+    },
+    "quality": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release": {
+      "type": "string",
+      "minLength": 1
+    },
+    "squares": {
+      "type": "object",
+      "minProperties": 300,
+      "maxProperties": 300,
+      "additionalProperties": {
+        "$ref": "square.json"
+      }
+    }
+  }
+}

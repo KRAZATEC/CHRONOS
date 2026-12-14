@@ -1,0 +1,35 @@
+{
+  "name": "chronos-pilot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "python scripts/release.py",
+    "prebuild": "python scripts/release.py",
+    "dev": "vite apps/web",
+    "build": "tsc --noEmit && vite build apps/web",
+    "preview": "vite preview apps/web",
+    "test": "vitest run tests/web",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "cesium": "1.137.0",
+    "proj4": "^2.19.10",
+    "lucide-react": "^0.562.0",
+    "@fontsource-variable/space-grotesk": "^5.2.0",
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource/ibm-plex-mono": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16",
+    "@playwright/test": "^1.57.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite-plugin-static-copy": "^3.1.4",
+    "prettier": "^3.7.0"
+  }
+}

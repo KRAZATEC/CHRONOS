@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+build/
+output/
+tmp/
+dist/
+.env*
+raw/
+test-results/
+playwright-report/
+apps/web/public/releases/
+apps/web/public/current.json
+*.log

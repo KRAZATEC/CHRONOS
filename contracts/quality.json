@@ -1,0 +1,75 @@
+{
+  "type": "object",
+  "required": [
+    "registration",
+    "approved",
+    "model_id",
+    "limitations"
+  ],
+  "properties": {
+    "registration": {
+      "type": "object",
+      "required": [
+        "controls",
+        "median_m",
+        "passed"
+      ],
+      "properties": {
+        "controls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "x",
+              "y",
+              "offset_m"
+            ],
+            "properties": {
+              "x": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 400
+              },
+              "y": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 400
+              },
+              "offset_m": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "median_m": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 15
+        },
+        "passed": {
+          "const": true
+        }
+      }
+    },
+    "approved": {
+      "type": "boolean"
+    },
+    "model_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

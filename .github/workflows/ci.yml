@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+      - name: Set up Python
+        run: uv sync --frozen --python 3.12
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Python lint & tests
+        run: |
+          uv run --frozen ruff check .
+          uv run --frozen python -m pytest -q
+          uv run --frozen python tests/fixtures/check_summary.py
+
+      - name: Unpack and verify pilot release
+        run: |
+          python3 scripts/release.py
+          uv run --frozen python -m pipeline.verify blr-01
+
+      - name: Typecheck, test, and build web app
+        run: |
+          npx tsc --noEmit
+          npm test
+          npm run build

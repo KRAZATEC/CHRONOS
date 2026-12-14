@@ -1,0 +1,87 @@
+{
+  "type": "object",
+  "required": [
+    "total_pixels",
+    "usable_pixels",
+    "comparable_pixels",
+    "coverage_fraction",
+    "changed_pixels",
+    "change_fraction_of_comparable",
+    "mapped_hectares",
+    "status"
+  ],
+  "properties": {
+    "total_pixels": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "usable_pixels": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "comparable_pixels": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "coverage_fraction": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "changed_pixels": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "change_fraction_of_comparable": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "mapped_hectares": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "enum": [
+        "unvalidated",
+        "low_coverage",
+        "ok"
+      ]
+    }
+  }
+}
